@@ -9,3 +9,9 @@ Due to the big image size, I decided to split the docker file into multiple stag
 ### should we have one Repo containing all the services? ( e.g server, web client, mobile app)
 
 Actually, we don't, as we may follow the **service-oriented architecture** and we may separate the authentication service or any other service out of the monolithic server. So we can use multiple repositories. 
+
+
+#### Everything is Separated module
+- module for the input which will be the database records ( frontend post requests / CSV reader / ... )
+- module for storing and retrieving from the database ( connections and basic CRUD operations )
+- module for sending the data to the clients ( the API end points )
