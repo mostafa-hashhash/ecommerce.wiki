@@ -15,13 +15,13 @@ customer
 
 admin 
 -------
-display all with categories and filters
-add product details
-reports queries
+- display all with categories and filters
+- add product details
+- reports queries
 
 
 hidden implementation
 --------------------------------
-auto remove the product if the store is empty, then notify the merchant to import new 
-	emails with managed service or message queue
+auto remove the product if the store is empty, then notify the merchant to import new,
+**emails with managed service or message queue**
 		
